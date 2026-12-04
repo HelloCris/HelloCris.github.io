@@ -178,6 +178,46 @@ export const sidebarConfig = [
   {
     text: "📈 考公考编",
     collapsed: false,
-    items: [{ text: "目录", link: "/gongkao/index.md" }],
+    items: [
+      { text: "目录", link: "/gongkao/index.md" },
+      {
+        text: "行测",
+        collapsed: true,
+        items: [
+          { text: "概览", link: "/gongkao/xingce/index.md" },
+          { text: "言语理解与表达", link: "/gongkao/xingce/yanyu.md" },
+          { text: "数量关系", link: "/gongkao/xingce/shuliang.md" },
+          { text: "判断推理", link: "/gongkao/xingce/panduan.md" },
+          { text: "资料分析", link: "/gongkao/xingce/ziliao.md" },
+          { text: "常识判断", link: "/gongkao/xingce/changshi.md" },
+        ],
+      },
+      {
+        text: "申论",
+        collapsed: true,
+        items: [
+          { text: "概览", link: "/gongkao/shenlun/index.md" },
+          { text: "申论基础", link: "/gongkao/shenlun/jichu.md" },
+          { text: "归纳概括", link: "/gongkao/shenlun/gaina.md" },
+          { text: "综合分析", link: "/gongkao/shenlun/fenxi.md" },
+          { text: "提出对策", link: "/gongkao/shenlun/duice.md" },
+          { text: "贯彻执行", link: "/gongkao/shenlun/zhixing.md" },
+          { text: "申发论述", link: "/gongkao/shenlun/zuowen.md" },
+        ],
+      },
+      {
+        text: "面试",
+        collapsed: true,
+        items: [
+          { text: "概览", link: "/gongkao/mianshi/index.md" },
+          { text: "面试基础", link: "/gongkao/mianshi/jichu.md" },
+          { text: "综合分析", link: "/gongkao/mianshi/zonghefenxi.md" },
+          { text: "计划组织协调", link: "/gongkao/mianshi/jihuazuzhi.md" },
+          { text: "人际关系", link: "/gongkao/mianshi/renjiguanxi.md" },
+          { text: "应急应变", link: "/gongkao/mianshi/yingjibian.md" },
+          { text: "其他题型", link: "/gongkao/mianshi/qita.md" },
+        ],
+      },
+    ],
   },
 ];
