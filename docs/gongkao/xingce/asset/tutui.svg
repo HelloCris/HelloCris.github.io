@@ -1,0 +1,56 @@
+<svg viewBox="0 0 680 392" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>图形推理标准解题流程（全称分行）</title>
+  <desc>基于图形推理标准解题逻辑：观察元素组成后分为四种情况，分别对应位置、样式、属性数量、特殊规律，找到规律后验证能否解释全部图形，不成立则换方向重试。分支框内的全称表述保留完整，仅拆为两行显示。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="250" y="40" width="180" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="340" y="62" text-anchor="middle" dominant-baseline="central" fill="#0C447C">观察元素组成</text>
+  <path d="M340 84 V100" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M108 100 H552" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M108 100 V116" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M256 100 V116" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M404 100 V116" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M552 100 V116" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="40" y="116" width="136" height="96" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="108" y="136" text-anchor="middle" dominant-baseline="central" fill="#0C447C">元素相同</text>
+  <text class="ts" x="108" y="158" text-anchor="middle" dominant-baseline="central" fill="#185FA5">位置规律</text>
+  <text class="ts" x="108" y="187" text-anchor="middle" dominant-baseline="central" fill="#185FA5">平移 / 旋转 / 翻转</text>
+  <rect x="188" y="116" width="136" height="96" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="256" y="136" text-anchor="middle" dominant-baseline="central" fill="#0C447C">元素相似</text>
+  <text class="ts" x="256" y="158" text-anchor="middle" dominant-baseline="central" fill="#185FA5">样式规律</text>
+  <text class="ts" x="256" y="178" text-anchor="middle" dominant-baseline="central" fill="#185FA5">遍历 / 加减同异</text>
+  <text class="ts" x="256" y="196" text-anchor="middle" dominant-baseline="central" fill="#185FA5">/ 黑白运算</text>
+  <rect x="336" y="116" width="136" height="96" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="404" y="136" text-anchor="middle" dominant-baseline="central" fill="#0C447C">元素不同</text>
+  <text class="ts" x="404" y="158" text-anchor="middle" dominant-baseline="central" fill="#185FA5">属性 → 数量</text>
+  <text class="ts" x="404" y="178" text-anchor="middle" dominant-baseline="central" fill="#185FA5">对称曲直开闭</text>
+  <text class="ts" x="404" y="196" text-anchor="middle" dominant-baseline="central" fill="#185FA5">→ 点线面角素</text>
+  <rect x="484" y="116" width="136" height="96" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="552" y="136" text-anchor="middle" dominant-baseline="central" fill="#0C447C">生活化 / 立体</text>
+  <text class="ts" x="552" y="158" text-anchor="middle" dominant-baseline="central" fill="#185FA5">特殊规律</text>
+  <text class="ts" x="552" y="178" text-anchor="middle" dominant-baseline="central" fill="#185FA5">功能元素 / 图形关系</text>
+  <text class="ts" x="552" y="196" text-anchor="middle" dominant-baseline="central" fill="#185FA5">/ 空间重构</text>
+  <path d="M108 212 V228" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M256 212 V228" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M404 212 V228" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M552 212 V228" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M108 228 H552" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M340 228 V248" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="180" y="248" width="320" height="44" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+  <text class="th" x="340" y="270" text-anchor="middle" dominant-baseline="central" fill="#633806">规律能否解释全部图形？</text>
+  <path d="M340 292 V308" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M230 308 H450" fill="none" stroke="#888780" stroke-width="1"/>
+  <path d="M230 308 V328" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <path d="M450 308 V328" fill="none" stroke="#888780" stroke-width="1" marker-end="url(#arrow)"/>
+  <text class="ts" x="240" y="320" fill="#5F5E5A">能</text>
+  <text class="ts" x="460" y="320" fill="#5F5E5A">不能</text>
+  <rect x="140" y="328" width="180" height="44" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text class="th" x="230" y="350" text-anchor="middle" dominant-baseline="central" fill="#0C447C">确定答案</text>
+  <rect x="360" y="328" width="180" height="44" rx="8" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.5"/>
+  <text class="th" x="450" y="350" text-anchor="middle" dominant-baseline="central" fill="#633806">换方向重试</text>
+  <path d="M540 350 H630 V94 H340 V100" fill="none" stroke="#BA7517" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <text class="ts" x="545" y="88" fill="#BA7517">不成立，换个方向</text>
+</svg>
