@@ -41,7 +41,7 @@ export default defineConfig({
       { text: "笔记", link: "/notes/index.md" },
       { text: "实战", link: "/projects/index.md" },
       { text: "面试", link: "/interview/index.md" },
-      { text: "成长", link: "/growth/index.md" },
+      { text: "考公考编", link: "/gongkao/index.md" },
     ],
     outline: {
       level: [2, 4],
