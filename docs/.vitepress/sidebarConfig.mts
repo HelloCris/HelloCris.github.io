@@ -166,13 +166,11 @@ export const sidebarConfig = [
         ],
       },
       {
-        text: "面经",
+        text: "工作经历",
         collapsed: true,
         items: [
-          { text: "honor", link: "/interview/experience/honor.md" },
-          { text: "baidu", link: "/interview/experience/baidu.md" },
-          { text: "360", link: "/interview/experience/360.md" },
-          { text: "haier", link: "/interview/experience/haier.md" },
+          { text: "荣耀", link: "/interview/experience/honor.md" },
+          { text: "海尔", link: "/interview/experience/haier.md" },
         ],
       },
     ],

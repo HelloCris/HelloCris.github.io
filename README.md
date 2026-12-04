@@ -12,13 +12,13 @@
 
 ## 文档内容
 
-| 目录 | 说明 |
-| --- | --- |
-| `docs/notes/` | 技术笔记：HTML、CSS、JS、TS、Vue、Java、Node.js、Electron、小程序、Git、Linux、网络 |
-| `docs/interview/` | 面试相关：八股文分类整理（JS/TS、HTML/CSS、浏览器与网络、框架、工程化、性能、安全、数据结构）及面经 |
-| `docs/projects/` | 项目总结：如荣耀官网项目的无障碍、国际化、性能优化等 |
-| `docs/profile/` | 个人介绍与免责声明 |
-| `docs/gongkao/` | 考公考编相关资料 |
+| 目录              | 说明                                                                                                    |
+| ----------------- | ------------------------------------------------------------------------------------------------------- |
+| `docs/notes/`     | 技术笔记：HTML、CSS、JS、TS、Vue、Java、Node.js、Electron、小程序、Git、Linux、网络                     |
+| `docs/interview/` | 面试相关：八股文分类整理（JS/TS、HTML/CSS、浏览器与网络、框架、工程化、性能、安全、数据结构）及工作经历 |
+| `docs/projects/`  | 项目总结：如荣耀官网项目的无障碍、国际化、性能优化等                                                    |
+| `docs/profile/`   | 个人介绍与免责声明                                                                                      |
+| `docs/gongkao/`   | 考公考编相关资料                                                                                        |
 
 ## 项目结构
 

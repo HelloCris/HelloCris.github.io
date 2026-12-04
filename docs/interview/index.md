@@ -20,12 +20,8 @@
 
 ### [数据结构问题](8part/dataStructure.md)
 
-## 面经
+## 工作经历
 
-### [honor](experience/honor.md)
+### [荣耀](experience/honor.md)
 
-### [baidu](experience/baidu.md)
-
-### [360](experience/360.md)
-
-### [haier](experience/haier.md)
+### [海尔](experience/haier.md)
