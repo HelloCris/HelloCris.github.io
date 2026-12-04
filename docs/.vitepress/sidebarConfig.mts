@@ -178,6 +178,17 @@ export const sidebarConfig = [
   {
     text: "📈 考公考编",
     collapsed: false,
-    items: [{ text: "目录", link: "/gongkao/index.md" }],
+    items: [
+      { text: "目录", link: "/gongkao/index.md" },
+      {
+        text: "备考内容",
+        collapsed: true,
+        items: [
+          { text: "行测", link: "/gongkao/xingce/index.md" },
+          { text: "申论", link: "/gongkao/shenlun/index.md" },
+          { text: "面试", link: "/gongkao/mianshi/index.md" },
+        ],
+      },
+    ],
   },
 ];
