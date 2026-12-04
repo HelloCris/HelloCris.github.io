@@ -14,7 +14,7 @@
 │   │   ├── config.mts         # 主配置文件
 │   │   ├── searchConfig.mts   # 搜索配置
 │   │   └── sidebarConfig.mts  # 侧边栏配置
-│   ├── growth/       # 成长相关文档
+│   ├── gongkao/      # 考公考编相关文档
 │   ├── interview/    # 面试记录
 │   ├── notes/        # 技术笔记
 │   ├── profile/      # 个人信息说明

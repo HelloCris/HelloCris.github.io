@@ -178,14 +178,8 @@ export const sidebarConfig = [
     ],
   },
   {
-    text: "📈 成长（预留）",
+    text: "📈 考公考编",
     collapsed: false,
-    items: [
-      { text: "目录", link: "/growth/index.md" },
-      {
-        text: "课题一",
-        items: [{ text: "第一节", link: "" }],
-      },
-    ],
+    items: [{ text: "目录", link: "/gongkao/index.md" }],
   },
 ];

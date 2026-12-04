@@ -32,10 +32,10 @@ features:
     details: 整理前端面试常见问题和解答，记录自己的面试经历。
     icon: 🎯
     link: /interview/index.md
-  - title: 个人成长日记
-    details: 分享职业发展和个人成长的思考。
+  - title: 考公考编
+    details: 记录考公考编的备考经验与学习思考。
     icon: 📈
-    link: /growth/index.md
+    link: /gongkao/index.md
 ---
 
 ## 欢迎来到 Cris Wiki
