@@ -180,6 +180,7 @@ export const sidebarConfig = [
     collapsed: false,
     items: [
       { text: "目录", link: "/gongkao/index.md" },
+      { text: "考试大纲", link: "/gongkao/dagang/index.md" },
       {
         text: "行测",
         collapsed: true,
